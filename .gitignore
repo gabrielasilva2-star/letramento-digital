@@ -1,10 +1,9 @@
+/vendor
 /node_modules
-/public/hot
+/.env
+/.env.backup
 /public/storage
 /storage/*.key
-/vendor
-.env
-.env.backup
 .phpunit.result.cache
 docker-compose.override.yml
 Homestead.json
