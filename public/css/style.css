@@ -1,0 +1,33 @@
+:root {
+    --primary: #55215f;
+}
+
+.bg-roxo {
+    background-color: var(--primary);
+}
+
+.banner {
+    background: linear-gradient(135deg, #55215f, #7a3b85);
+    color: white;
+    padding: 80px 0;
+}
+
+.footer {
+    background: #f5f5f5;
+    padding: 20px 0;
+}
+
+.help-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: var(--primary);
+    color: white;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 45px;
+    text-decoration: none;
+    font-weight: bold;
+}
